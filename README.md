@@ -81,7 +81,7 @@ A retrieval-augmented chatbot that lets users upload PDFs and ask questions in p
 <br/><br/>
 <b>Industry:</b> Enterprise AI<br/>
 <img src="https://img.shields.io/badge/Status-In%20Progress-00C9A7?style=flat-square"/>
-<a href="https://github.com/saksham-mishra24/genai-document-qa"><img src="https://img.shields.io/badge/Repo-View-2c5364?style=flat-square&logo=github"/></a>
+<a href="https://github.com/shailendrasingh381-spec/genai-document-qa"><img src="https://img.shields.io/badge/Repo-View-2c5364?style=flat-square&logo=github"/></a>
 </td>
 <td width="50%" valign="top">
 <h4>📉 Customer Churn Prediction</h4>
@@ -90,7 +90,7 @@ A classification model on public telecom/SaaS data to predict which customers ar
 <br/><br/>
 <b>Industry:</b> Telecom / SaaS<br/>
 <img src="https://img.shields.io/badge/Status-In%20Progress-00C9A7?style=flat-square"/>
-<a href="https://github.com/saksham-mishra24/customer-churn-prediction"><img src="https://img.shields.io/badge/Repo-View-2c5364?style=flat-square&logo=github"/></a>
+<a href="https://github.com/shailendrasingh381-spec/customer-churn-prediction"><img src="https://img.shields.io/badge/Repo-View-2c5364?style=flat-square&logo=github"/></a>
 </td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@ Time-series forecasting of product demand from public retail sales data, with an
 <br/><br/>
 <b>Industry:</b> Retail / E-commerce<br/>
 <img src="https://img.shields.io/badge/Status-In%20Progress-00C9A7?style=flat-square"/>
-<a href="https://github.com/saksham-mishra24/retail-demand-forecasting"><img src="https://img.shields.io/badge/Repo-View-2c5364?style=flat-square&logo=github"/></a>
+<a href="https://github.com/shailendrasingh381-spec/retail-demand-forecasting"><img src="https://img.shields.io/badge/Repo-View-2c5364?style=flat-square&logo=github"/></a>
 </td>
 <td width="50%" valign="top">
 <h4>💳 Fraud Detection with Deep Learning</h4>
@@ -110,7 +110,7 @@ A neural network for detecting fraudulent transactions on an imbalanced public d
 <br/><br/>
 <b>Industry:</b> FinTech / Banking<br/>
 <img src="https://img.shields.io/badge/Status-In%20Progress-00C9A7?style=flat-square"/>
-<a href="https://github.com/saksham-mishra24/fraud-detection-dl"><img src="https://img.shields.io/badge/Repo-View-2c5364?style=flat-square&logo=github"/></a>
+<a href="https://github.com/shailendrasingh381-spec/fraud-detection-dl"><img src="https://img.shields.io/badge/Repo-View-2c5364?style=flat-square&logo=github"/></a>
 </td>
 </tr>
 <tr>
@@ -121,7 +121,7 @@ An NLP pipeline that classifies e-commerce reviews by sentiment and surfaces the
 <br/><br/>
 <b>Industry:</b> E-commerce<br/>
 <img src="https://img.shields.io/badge/Status-In%20Progress-00C9A7?style=flat-square"/>
-<a href="https://github.com/saksham-mishra24/review-sentiment-analyzer"><img src="https://img.shields.io/badge/Repo-View-2c5364?style=flat-square&logo=github"/></a>
+<a href="https://github.com/shailendrasingh381-spec/review-sentiment-analyzer"><img src="https://img.shields.io/badge/Repo-View-2c5364?style=flat-square&logo=github"/></a>
 </td>
 <td width="50%" valign="top">
 <h4>☁️ Cloud Data Pipeline & Analytics</h4>
@@ -130,7 +130,7 @@ A containerized ETL pipeline that ingests public API data, cleans it, loads it i
 <br/><br/>
 <b>Industry:</b> Data Engineering / Cloud<br/>
 <img src="https://img.shields.io/badge/Status-Planned-2c5364?style=flat-square"/>
-<a href="https://github.com/saksham-mishra24/cloud-data-pipeline"><img src="https://img.shields.io/badge/Repo-View-2c5364?style=flat-square&logo=github"/></a>
+<a href="https://github.com/shailendrasingh381-spec/cloud-data-pipeline"><img src="https://img.shields.io/badge/Repo-View-2c5364?style=flat-square&logo=github"/></a>
 </td>
 </tr>
 </table>
@@ -151,12 +151,12 @@ A containerized ETL pipeline that ingests public API data, cleans it, loads it i
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=saksham-mishra24&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=00C9A7&icon_color=00C9A7&text_color=c9d1d9&count_private=true"/>
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=saksham-mishra24&theme=tokyonight&hide_border=true&background=0f2027&stroke=00C9A7&ring=00C9A7&fire=00C9A7&currStreakLabel=00C9A7&sideLabels=c9d1d9&dates=c9d1d9&currStreakNum=ffffff"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shailendrasingh381-spec&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=00C9A7&icon_color=00C9A7&text_color=c9d1d9&count_private=true"/>
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=shailendrasingh381-spec&theme=tokyonight&hide_border=true&background=0f2027&stroke=00C9A7&ring=00C9A7&fire=00C9A7&currStreakLabel=00C9A7&sideLabels=c9d1d9&dates=c9d1d9&currStreakNum=ffffff"/>
 
 <br/><br/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saksham-mishra24&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=00C9A7&text_color=c9d1d9"/>
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shailendrasingh381-spec&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=00C9A7&text_color=c9d1d9"/>
 
 </div>
 
@@ -166,7 +166,7 @@ A containerized ETL pipeline that ingests public API data, cleans it, loads it i
 
 <div align="center">
 
-<a href="https://github.com/saksham-mishra24"><img src="https://img.shields.io/badge/GitHub-saksham--mishra24-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/shailendrasingh381-spec"><img src="https://img.shields.io/badge/GitHub-shailendrasingh381-spec-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 <br/><br/>
